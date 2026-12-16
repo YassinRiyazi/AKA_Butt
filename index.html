@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="description" content="Christmas Show Whodunit jury ballot">
+  <title data-de="Wer war’s? 🎄 Gib dein Urteil ab">Whodunit? 🎄 Cast your verdict</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="language.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <button class="btn" id="language" lang="de">Deutsch</button>
+      <h1 class="title" data-de="WER WAR’S?!">WHO&nbsp;DUN&nbsp;IT?!</h1>
+      <div class="subtitle" data-de="🎄 Sechs Verdächtige. Ein Weihnachtsfest. Kein einziges Plätzchen mehr. Ihr seid die Jury!">
+        🎄 Six suspects. One Christmas. Zero cookies left. You are the jury!
+      </div>
+    </header>
+
+    <section id="ballot">
+      <article class="card suspect" data-name="Csányi">
+        <div class="wanted">
+          <div class="avatar">🔔</div>
+          <div>
+            <div class="tag" data-de="VERDÄCHTIGE PERSON NR. 1">SUSPECT #1</div>
+            <div class="name display">Csányi</div>
+            <div class="alibi" data-de="Kaffeetasse in Hjs Zimmer.">Coffee cups found in HJ's room</div>
+          </div>
+        </div>
+        <div class="choices">
+          <button class="btn choice innocent" data-v="innocent" data-de="😇 Unschuldig">😇 Innocent</button>
+          <button class="btn choice guilty" data-v="guilty" data-de="😈 Schuldig">😈 Guilty</button>
+        </div>
+      </article>
+
+      <article class="card suspect" data-name="Blom">
+        <div class="wanted">
+          <div class="avatar">🌸</div>
+          <div>
+            <div class="tag" data-de="VERDÄCHTIGE PERSON NR. 2">SUSPECT #2</div>
+            <div class="name display">Blom</div>
+            <div class="alibi" data-de="Schläft im Zimmer von HJ.">Sleeping in HJ's room</div>
+          </div>
+        </div>
+        <div class="choices">
+          <button class="btn choice innocent" data-v="innocent" data-de="😇 Unschuldig">😇 Innocent</button>
+          <button class="btn choice guilty" data-v="guilty" data-de="😈 Schuldig">😈 Guilty</button>
+        </div>
+      </article>
+
+      <article class="card suspect" data-name="Landfester">
+        <div class="wanted">
+          <div class="avatar">🎩</div>
+          <div>
+            <div class="tag" data-de="VERDÄCHTIGE PERSON NR. 3">SUSPECT #3</div>
+            <div class="name display">Landfester</div>
+            <div class="alibi" data-de="Arbeitet mit Kaloyan.">Working with Kaloyan</div>
+          </div>
+        </div>
+        <div class="choices">
+          <button class="btn choice innocent" data-v="innocent" data-de="😇 Unschuldig">😇 Innocent</button>
+          <button class="btn choice guilty" data-v="guilty" data-de="😈 Schuldig">😈 Guilty</button>
+        </div>
+      </article>
+
+      <article class="card suspect" data-name="Gräter">
+        <div class="wanted">
+          <div class="avatar">🐟</div>
+          <div>
+            <div class="tag" data-de="VERDÄCHTIGE PERSON NR. 4">SUSPECT #4</div>
+            <div class="name display">Gräter</div>
+            <div class="alibi" data-de="Betreut HJs talentierte Forscher.">Stealing HJ's talented researchers</div>
+          </div>
+        </div>
+        <div class="choices">
+          <button class="btn choice innocent" data-v="innocent" data-de="😇 Unschuldig">😇 Innocent</button>
+          <button class="btn choice guilty" data-v="guilty" data-de="😈 Schuldig">😈 Guilty</button>
+        </div>
+      </article>
+
+      <article class="card suspect" data-name="Weil">
+        <div class="wanted">
+          <div class="avatar">🥛</div>
+          <div>
+            <div class="tag" data-de="VERDÄCHTIGE PERSON NR. 5">SUSPECT #5</div>
+            <div class="name display">Weil</div>
+            <div class="alibi" data-de="Nano-Diamant-Geschäft.">Nano Diamond business</div>
+          </div>
+        </div>
+        <div class="choices">
+          <button class="btn choice innocent" data-v="innocent" data-de="😇 Unschuldig">😇 Innocent</button>
+          <button class="btn choice guilty" data-v="guilty" data-de="😈 Schuldig">😈 Guilty</button>
+        </div>
+      </article>
+
+      <article class="card suspect" data-name="Bonn">
+        <div class="wanted">
+          <div class="avatar">🎁</div>
+          <div>
+            <div class="tag" data-de="VERDÄCHTIGE PERSON NR. 6">SUSPECT #6</div>
+            <div class="name display">Bonn</div>
+            <div class="alibi" data-de="Wird der attraktivste Direktor werden.">Becoming the most handsome director</div>
+          </div>
+        </div>
+        <div class="choices">
+          <button class="btn choice innocent" data-v="innocent" data-de="😇 Unschuldig">😇 Innocent</button>
+          <button class="btn choice guilty" data-v="guilty" data-de="😈 Schuldig">😈 Guilty</button>
+        </div>
+      </article>
+    </section>
+
+    <section id="done" class="card done-screen hidden">
+      <div class="big">🔨</div>
+      <h2 class="display" data-de="DIE JURY HAT GESPROCHEN!">THE JURY HAS SPOKEN!</h2>
+      <p data-de="Dein Urteil wurde in diesem Browser gespeichert.">Your verdict has been saved in this browser.</p>
+      <p class="done-detail" data-de="Diese statische Seite sendet keine Ergebnisse an den Gastgeber.">
+        This static page does not send results to the host.
+      </p>
+    </section>
+  </main>
+
+  <div class="submit-bar" id="bar">
+    <div class="progress" id="progress" data-de="0 von 6 beurteilt">0 / 6 judged</div>
+    <button class="btn btn-gold" id="submit" disabled data-de="⚖️ Urteil abgeben!">⚖️ Submit Verdict!</button>
+  </div>
+</body>
+</html>
